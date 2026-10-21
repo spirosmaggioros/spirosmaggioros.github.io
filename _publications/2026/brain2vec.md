@@ -15,6 +15,6 @@ authors:
 - Aristeidis Sotiras
 - Christos Davatzikos
 links:
-  Paper: https://drive.google.com/file/d/14sY7R_YBVky_oycJrUbeCmpqDKlmn0b_/view?usp=sharing
+  Paper: https://arxiv.org/abs/2610.28411
   Code: https://github.com/CBICA/Brain2Vec
 ---
