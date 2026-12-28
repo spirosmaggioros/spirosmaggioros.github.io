@@ -16,10 +16,9 @@ linkedin: spirosmaggioros
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I'm Spiros Maggioros, a Machine Learning Researcher at AI2D working under Prof. Christos Davatzikos and Guray Erus, Penn Medicine 
-    and also a final year undergraduate student of electrical & computer engineering at NTUA. My interests focuses on computer vision,
-    multi-modal foundation models and efficient pre-training and inference. I'm also interested in machine learning, algorithms and 
-    optimization, contributing to many open source projects over the years.
+    I'm Spiros Maggioros, a Machine Learning Researcher at AI2D - Penn Medicine, working under Prof. Christos Davatzikos and Guray Erus
+    My interests focuses on computer vision, multi-modal foundation models and efficient pre-training and inference.
+    I'm also interested in machine learning, algorithms and optimization, contributing to many open source projects over the years.
   </p>
   <p>
     For the past three years, I am part of NiChart, a cloud-based framework with deep learning and machine learning models for neuroimaging
