@@ -48,8 +48,8 @@ education:
     date: Sep. 2021 - Feb. 2027
 
 experience:
-  - name: University of Pennsylvania - CBICA
-    logo: /assets/images/photos/cbica.png
+  - name: University of Pennsylvania - AI2D
+    logo: /assets/images/photos/pennmedicine.png
     position: Machine Learning Researcher
     date: Jul. 2024 - Present
   - name: O.T.E - Hellenic Telekom
