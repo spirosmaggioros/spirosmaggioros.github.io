@@ -3,7 +3,7 @@ navbar_name: "Spiros Maggioros"
 
 positions:
   - name: Machine Learning Researcher
-  - name: CBICA, University of Pennsylvania
+  - name: AI2D - University of Pennsylvania
     logo: /assets/photos/cbica.png
 
 email: "Spiros.Maggioros@pennmedicine.upenn.edu"
@@ -16,14 +16,25 @@ linkedin: spirosmaggioros
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I'm Spiros Maggioros, a Machine Learning Researcher at CBICA, Penn Medicine and also a final year undergraduate student of electrical & computer 
-    engineering at NTUA. I spend most of my time implementing and training 3D Deep Learning models for brain imaging. I'm also interested in generic machine learning/computer vision 
-    algorithms and optimization, contributing to many open source projects over the years.
+    I'm Spiros Maggioros, a Machine Learning Researcher at AI2D working under Prof. Christos Davatzikos and Guray Erus, Penn Medicine 
+    and also a final year undergraduate student of electrical & computer engineering at NTUA. My interests focuses on computer vision,
+    multi-modal foundation models and efficient pre-training and inference. I'm also interested in machine learning, algorithms and 
+    optimization, contributing to many open source projects over the years.
   </p>
   <p>
-    The last two years i'm part of NiChart, a cloud-based application for neuroimaging research that provide wide access to many tools that we develop in CBICA. The NiChart project is 
-    supported, in part, by <b>NIH grants U24NS130411 and RF1AG054409</b> and the cloud implementation is also supported by <b>Amazon Web Services (AWS)</b>. On NiChart, you can find all of 
-    my models including Brain2Vec, DeepSPARE-BA and all derived models.
+    For the past three years, I am part of NiChart, a cloud-based framework with deep learning and machine learning models for neuroimaging
+    research. The NiChart project is supported by <b>NIH grants U24NS130411 and RF1AG054409</b> and the cloud implementation is
+    also supported by <b>Amazon Web Services (AWS)</b>.
+  </p>
+  <p>
+    As for my open-source work, all of our model weights (<a href="https://arxiv.org/abs/2610.28411">Brain2Vec</a>, 
+    DeepSPARE-BA,<a href="https://github.com/CBICA/DLICV">DLICV</a>, <a href="https://github.com/CBICA/DLMUSE">DLMUSE</a>)
+    are available as gated weights on hugging face and their code is publicly available on GitHub. I also created <a href="https://github.com/spirosmaggioros/AlgoPlus">AlgoPlus</a>, 
+    <a href="https://github.com/spirosmaggioros/ClusterXX">ClusterXX</a>, and made some notable contributions on 
+    <a href="https://github.com/epics-lab/BrainFMBench">BrainFMBench</a> and <a href="https://github.com/TheAlgorithms/Zig">TheAlgorithms</a>.
+  </p>
+  <p>
+    I am 
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
