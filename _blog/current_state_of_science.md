@@ -1,6 +1,8 @@
 ---
 layout: post
-title: My thoughts on the current state of computer science and my future plans
+title: "My thoughts on the current state of computer science and my future
+plans"
+date: 2026-12-30
 ---
 
 
